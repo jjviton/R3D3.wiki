@@ -23,3 +23,12 @@ Como crear librerías en Arduino
 ![](https://images-na.ssl-images-amazon.com/images/I/61X%2BN8QB0rL._SX342_.jpg)
 
 [Pagina de Referencia](http://howtomechatronics.com/tutorials/arduino/ultrasonic-sensor-hc-sr04/)
+
+
+### HEAD
+
+
+Rodamiento [thingiverse](https://www.thingiverse.com/thing:1408935/#comments)
+
+He descubierto que las canicas de mármol son de diámetro un poco distinto unas de otras. Con esta pieza hago un 'expand' en el thingiverse (103-104) un 4% más grandes para adaptar a la bola. También es importante limar el interior de la impresión para limar asperezas. :-)
+
