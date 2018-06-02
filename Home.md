@@ -7,7 +7,11 @@ Welcome to the R3D3 wiki!
 
 ![](https://github.com/jjviton/R3D3/blob/master/fotos/20180111_190317.jpg)
 
+![](https://github.com/jjviton/R3D3/blob/master/fotos/20180111_190322.jpg)
+
 ![](https://github.com/jjviton/R3D3/blob/master/fotos/Copia%20de%2020180524_185530.jpg)
+
+
 
 
 
