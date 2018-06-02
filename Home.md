@@ -1,6 +1,16 @@
 Welcome to the R3D3 wiki!
 
 
+# R3D3 terminado
+
+![](https://github.com/jjviton/R3D3/blob/master/fotos/20180111_171730.jpg)
+
+![](https://github.com/jjviton/R3D3/blob/master/fotos/20180111_190317.jpg)
+
+![](https://github.com/jjviton/R3D3/blob/master/fotos/Copia%20de%2020180524_185530.jpg)
+
+
+
 # Control de Motores: Puente en H.
 
 ![](http://www.openhacks.com/uploadsproductos/13993462950.jpg)
