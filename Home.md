@@ -3,7 +3,7 @@ Welcome to the R3D3 wiki!
 
 # R3D3 terminado
 
-![](https://github.com/jjviton/R3D3/blob/master/fotos/20180111_171730.jpg -webkit-transform: rotate(90deg);)
+![](https://github.com/jjviton/R3D3/blob/master/fotos/20180111_171730.jpg rotate(90deg))
 
 ![](https://github.com/jjviton/R3D3/blob/master/fotos/20180111_190317.jpg)
 
